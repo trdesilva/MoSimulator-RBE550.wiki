@@ -1,0 +1,3 @@
+# Editor
+## Scene debugging
+You can visually explore the Scene Hierarchy in the Scene tab while the game is running (and while it's paused). Clicking on an object in the Scene view will select it in the Hierarchy and Inspector tabs, which show live game data. Enabling Gizmos on the Game tab will also highlight the selected object in the game camera's view. Editing values in the Inspector tab works and will be reflected on the next rendered frame.
